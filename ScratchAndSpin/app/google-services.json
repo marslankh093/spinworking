@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "770285004931",
+    "firebase_url": "https://fir-app-34d8d.firebaseio.com",
+    "project_id": "fir-app-34d8d",
+    "storage_bucket": "fir-app-34d8d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:770285004931:android:318796b7251181059fd3b6",
+        "android_client_info": {
+          "package_name": "com.myapps.scratchandwin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "770285004931-p57dd458ckoqa02456ma5cprfh26lrit.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoZ7ju85IeDRqa-b5FZEKnFuq-lgLTnMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "770285004931-p57dd458ckoqa02456ma5cprfh26lrit.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
